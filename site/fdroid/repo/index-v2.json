@@ -1,0 +1,73 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "yaaihh"
+    },
+    "description": {
+      "en-US": "Official yaaihh Android releases (signed offline)."
+    },
+    "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
+    "timestamp": 1796036006848,
+    "webBaseUrl": "https://github.com/tommanis1/yaaihh/releases"
+  },
+  "packages": {
+    "dev.yaaihh.android": {
+      "metadata": {
+        "added": 1796036006848,
+        "lastUpdated": 1796036006848,
+        "name": {
+          "en-US": "yaaihh"
+        },
+        "summary": {
+          "en-US": "Native Android window for yaaihh agent teams"
+        },
+        "description": {
+          "en-US": "Thin native Rune client connecting to your yaaihh servers over host-key-pinned SSH."
+        },
+        "license": "MIT",
+        "sourceCode": "https://github.com/tommanis1/yaaihh",
+        "issueTracker": "https://github.com/tommanis1/yaaihh/issues",
+        "categories": [
+          "Development"
+        ]
+      },
+      "versions": {
+        "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225": {
+          "added": 1796036006848,
+          "file": {
+            "name": "/yaaihh-0.5.0-arm64-v8a.apk",
+            "sha256": "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225",
+            "size": 34472419
+          },
+          "manifest": {
+            "versionName": "0.5.0",
+            "versionCode": 29933881,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852"
+              ]
+            },
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

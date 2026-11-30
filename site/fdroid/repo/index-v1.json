@@ -1,0 +1,66 @@
+{
+  "repo": {
+    "timestamp": 1796036006848,
+    "version": 20002,
+    "name": "yaaihh",
+    "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
+    "description": "Official yaaihh Android releases (signed offline)."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "packageName": "dev.yaaihh.android",
+      "name": "yaaihh",
+      "summary": "Native Android window for yaaihh agent teams",
+      "description": "Thin native Rune client connecting to your yaaihh servers over host-key-pinned SSH.",
+      "license": "MIT",
+      "sourceCode": "https://github.com/tommanis1/yaaihh",
+      "issueTracker": "https://github.com/tommanis1/yaaihh/issues",
+      "categories": [
+        "Development"
+      ],
+      "suggestedVersionCode": "29933881",
+      "suggestedVersionName": "0.5.0",
+      "added": 1796036006848,
+      "lastUpdated": 1796036006848
+    }
+  ],
+  "packages": {
+    "dev.yaaihh.android": [
+      {
+        "packageName": "dev.yaaihh.android",
+        "versionName": "0.5.0",
+        "versionCode": 29933881,
+        "apkName": "yaaihh-0.5.0-arm64-v8a.apk",
+        "hash": "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225",
+        "hashType": "sha256",
+        "size": 34472419,
+        "minSdkVersion": 26,
+        "targetSdkVersion": 36,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
+        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
+        "added": 1796036006848,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ]
+      }
+    ]
+  }
+}

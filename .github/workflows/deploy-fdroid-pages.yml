@@ -1,0 +1,35 @@
+name: Deploy Offline-Signed F-Droid Repo to GitHub Pages
+on:
+  push:
+    branches: [fdroid-pages]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch offline-signed APK from GitHub Release and verify SHA-256
+        run: |
+          curl -fsSL -o site/fdroid/repo/yaaihh-0.5.0-arm64-v8a.apk \
+            "https://github.com/tommanis1/yaaihh/releases/download/android-v0.5.0/yaaihh-0.5.0-arm64-v8a.apk"
+          (cd site/fdroid/repo && sha256sum -c yaaihh-0.5.0-arm64-v8a.apk.sha256)
+          touch site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
