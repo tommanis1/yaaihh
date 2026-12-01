@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796147297662,
+    "timestamp": 1796147602287,
     "version": 20002,
     "name": "yaaihh",
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
@@ -22,10 +22,10 @@
       "categories": [
         "Development"
       ],
-      "suggestedVersionCode": "506",
+      "suggestedVersionCode": "29935791",
       "suggestedVersionName": "0.5.6",
-      "added": 1796147297662,
-      "lastUpdated": 1796147297662
+      "added": 1796147602287,
+      "lastUpdated": 1796147602287
     }
   ],
   "packages": {
@@ -33,9 +33,9 @@
       {
         "packageName": "dev.yaaihh.android",
         "versionName": "0.5.6",
-        "versionCode": 506,
+        "versionCode": 29935791,
         "apkName": "yaaihh-0.5.6-arm64-v8a.apk",
-        "hash": "41939f3b8fdbeec4ee23781594d61749d2cd9965d6ca85c9fde8048307aed29a",
+        "hash": "415b772e385dfa3c16ea49908c9819d99b33ba0061afa7541b482e9da0c10967",
         "hashType": "sha256",
         "size": 35189219,
         "minSdkVersion": 26,
@@ -45,7 +45,7 @@
         ],
         "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
         "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796147297662,
+        "added": 1796147602287,
         "uses-permission": [
           [
             "android.permission.INTERNET",
