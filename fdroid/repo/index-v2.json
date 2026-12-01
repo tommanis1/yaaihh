@@ -7,14 +7,14 @@
       "en-US": "Official yaaihh Android releases (signed offline)."
     },
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
-    "timestamp": 1796036006848,
+    "timestamp": 1796111408550,
     "webBaseUrl": "https://github.com/tommanis1/yaaihh/releases"
   },
   "packages": {
     "dev.yaaihh.android": {
       "metadata": {
-        "added": 1796036006848,
-        "lastUpdated": 1796036006848,
+        "added": 1796028694279,
+        "lastUpdated": 1796111408550,
         "name": {
           "en-US": "yaaihh"
         },
@@ -32,16 +32,51 @@
         ]
       },
       "versions": {
-        "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225": {
-          "added": 1796036006848,
+        "0e724ecae6e603de51c125128d4f650f79d1f124ff351c5cad17d163c1c34fbd": {
+          "added": 1796111408550,
           "file": {
-            "name": "/yaaihh-0.5.0-arm64-v8a.apk",
-            "sha256": "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225",
-            "size": 34472419
+            "name": "/yaaihh-0.5.2-arm64-v8a.apk",
+            "sha256": "0e724ecae6e603de51c125128d4f650f79d1f124ff351c5cad17d163c1c34fbd",
+            "size": 34693603
           },
           "manifest": {
-            "versionName": "0.5.0",
-            "versionCode": 29933881,
+            "versionName": "0.5.2",
+            "versionCode": 29935240,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852"
+              ]
+            },
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              }
+            ]
+          }
+        },
+        "f60b7e6eb8f84394d919aedbf040f0aaa43bed0aacba416ae9dcc79b087cc39d": {
+          "added": 1796028694279,
+          "file": {
+            "name": "/yaaihh-0.4.2-arm64-v8a.apk",
+            "sha256": "f60b7e6eb8f84394d919aedbf040f0aaa43bed0aacba416ae9dcc79b087cc39d",
+            "size": 91410915
+          },
+          "manifest": {
+            "versionName": "0.4.2",
+            "versionCode": 29933804,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 36

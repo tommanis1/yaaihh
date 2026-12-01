@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796036006848,
+    "timestamp": 1796111408550,
     "version": 20002,
     "name": "yaaihh",
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
@@ -22,22 +22,22 @@
       "categories": [
         "Development"
       ],
-      "suggestedVersionCode": "29933881",
-      "suggestedVersionName": "0.5.0",
-      "added": 1796036006848,
-      "lastUpdated": 1796036006848
+      "suggestedVersionCode": "29935240",
+      "suggestedVersionName": "0.5.2",
+      "added": 1796028694279,
+      "lastUpdated": 1796111408550
     }
   ],
   "packages": {
     "dev.yaaihh.android": [
       {
         "packageName": "dev.yaaihh.android",
-        "versionName": "0.5.0",
-        "versionCode": 29933881,
-        "apkName": "yaaihh-0.5.0-arm64-v8a.apk",
-        "hash": "5af2a9ff2b43b36d46fab2ba517cadc74434b4557529eb38a0397d33031ed225",
+        "versionName": "0.5.2",
+        "versionCode": 29935240,
+        "apkName": "yaaihh-0.5.2-arm64-v8a.apk",
+        "hash": "0e724ecae6e603de51c125128d4f650f79d1f124ff351c5cad17d163c1c34fbd",
         "hashType": "sha256",
-        "size": 34472419,
+        "size": 34693603,
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
         "nativecode": [
@@ -45,7 +45,38 @@
         ],
         "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
         "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796036006848,
+        "added": 1796111408550,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ]
+        ]
+      },
+      {
+        "packageName": "dev.yaaihh.android",
+        "versionName": "0.4.2",
+        "versionCode": 29933804,
+        "apkName": "yaaihh-0.4.2-arm64-v8a.apk",
+        "hash": "f60b7e6eb8f84394d919aedbf040f0aaa43bed0aacba416ae9dcc79b087cc39d",
+        "hashType": "sha256",
+        "size": 91410915,
+        "minSdkVersion": 26,
+        "targetSdkVersion": 36,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
+        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
+        "added": 1796028694279,
         "uses-permission": [
           [
             "android.permission.INTERNET",
