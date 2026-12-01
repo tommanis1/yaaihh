@@ -6,15 +6,15 @@
     "description": {
       "en-US": "Official yaaihh Android releases (signed offline)."
     },
-    "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
-    "timestamp": 1796135542034,
+    "address": "https://tommasopacciani.com/yaaihh/fdroid/repo",
+    "timestamp": 1796135690209,
     "webBaseUrl": "https://github.com/tommanis1/yaaihh/releases"
   },
   "packages": {
     "dev.yaaihh.android": {
       "metadata": {
         "added": 1796028694279,
-        "lastUpdated": 1796135542034,
+        "lastUpdated": 1796135690209,
         "name": {
           "en-US": "yaaihh"
         },
@@ -33,7 +33,7 @@
       },
       "versions": {
         "914944e55eb0db6df7142f5adec33b74c03810114dc56e6e0cc6a242766ee04f": {
-          "added": 1796135542034,
+          "added": 1796135690209,
           "file": {
             "name": "/yaaihh-0.5.4-arm64-v8a.apk",
             "sha256": "914944e55eb0db6df7142f5adec33b74c03810114dc56e6e0cc6a242766ee04f",
