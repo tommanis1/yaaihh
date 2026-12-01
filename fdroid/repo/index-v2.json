@@ -7,14 +7,14 @@
       "en-US": "Official yaaihh Android releases (signed offline)."
     },
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
-    "timestamp": 1796147602287,
+    "timestamp": 1796150336185,
     "webBaseUrl": "https://github.com/tommanis1/yaaihh/releases"
   },
   "packages": {
     "dev.yaaihh.android": {
       "metadata": {
-        "added": 1796147602287,
-        "lastUpdated": 1796147602287,
+        "added": 1796150336185,
+        "lastUpdated": 1796150336185,
         "name": {
           "en-US": "yaaihh"
         },
@@ -32,16 +32,16 @@
         ]
       },
       "versions": {
-        "415b772e385dfa3c16ea49908c9819d99b33ba0061afa7541b482e9da0c10967": {
-          "added": 1796147602287,
+        "e97e0bfcb97e482213c5201b8e3ec76bab34a61071a31a128c1da706689a0c84": {
+          "added": 1796150336185,
           "file": {
-            "name": "/yaaihh-0.5.6-arm64-v8a.apk",
-            "sha256": "415b772e385dfa3c16ea49908c9819d99b33ba0061afa7541b482e9da0c10967",
-            "size": 35189219
+            "name": "/yaaihh-0.5.7-arm64-v8a.apk",
+            "sha256": "e97e0bfcb97e482213c5201b8e3ec76bab34a61071a31a128c1da706689a0c84",
+            "size": 37650915
           },
           "manifest": {
-            "versionName": "0.5.6",
-            "versionCode": 29935791,
+            "versionName": "0.5.7",
+            "versionCode": 29935836,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 36
