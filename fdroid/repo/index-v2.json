@@ -7,14 +7,14 @@
       "en-US": "Official yaaihh Android releases (signed offline)."
     },
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
-    "timestamp": 1796111408550,
+    "timestamp": 1796126424154,
     "webBaseUrl": "https://github.com/tommanis1/yaaihh/releases"
   },
   "packages": {
     "dev.yaaihh.android": {
       "metadata": {
         "added": 1796028694279,
-        "lastUpdated": 1796111408550,
+        "lastUpdated": 1796126424154,
         "name": {
           "en-US": "yaaihh"
         },
@@ -32,6 +32,41 @@
         ]
       },
       "versions": {
+        "bb4bd797a81c2e2911b83ece6a51f50a7c2df84ca272214b88b36215e1096682": {
+          "added": 1796126424154,
+          "file": {
+            "name": "/yaaihh-0.5.3-arm64-v8a.apk",
+            "sha256": "bb4bd797a81c2e2911b83ece6a51f50a7c2df84ca272214b88b36215e1096682",
+            "size": 34845155
+          },
+          "manifest": {
+            "versionName": "0.5.3",
+            "versionCode": 29935436,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852"
+              ]
+            },
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              }
+            ]
+          }
+        },
         "0e724ecae6e603de51c125128d4f650f79d1f124ff351c5cad17d163c1c34fbd": {
           "added": 1796111408550,
           "file": {
