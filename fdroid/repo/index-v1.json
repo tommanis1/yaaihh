@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796140313402,
+    "timestamp": 1796147297662,
     "version": 20002,
     "name": "yaaihh",
     "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
@@ -22,22 +22,22 @@
       "categories": [
         "Development"
       ],
-      "suggestedVersionCode": "29935669",
-      "suggestedVersionName": "0.5.5",
-      "added": 1796028694279,
-      "lastUpdated": 1796140313402
+      "suggestedVersionCode": "506",
+      "suggestedVersionName": "0.5.6",
+      "added": 1796147297662,
+      "lastUpdated": 1796147297662
     }
   ],
   "packages": {
     "dev.yaaihh.android": [
       {
         "packageName": "dev.yaaihh.android",
-        "versionName": "0.5.5",
-        "versionCode": 29935669,
-        "apkName": "yaaihh-0.5.5-arm64-v8a.apk",
-        "hash": "4deecf89ffe0ff1f798ab2d87a74b1b5aa6ccff33e388b0ef60163fbae9bf683",
+        "versionName": "0.5.6",
+        "versionCode": 506,
+        "apkName": "yaaihh-0.5.6-arm64-v8a.apk",
+        "hash": "41939f3b8fdbeec4ee23781594d61749d2cd9965d6ca85c9fde8048307aed29a",
         "hashType": "sha256",
-        "size": 34890211,
+        "size": 35189219,
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
         "nativecode": [
@@ -45,131 +45,7 @@
         ],
         "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
         "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796140313402,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ]
-        ]
-      },
-      {
-        "packageName": "dev.yaaihh.android",
-        "versionName": "0.5.4",
-        "versionCode": 29935590,
-        "apkName": "yaaihh-0.5.4-arm64-v8a.apk",
-        "hash": "914944e55eb0db6df7142f5adec33b74c03810114dc56e6e0cc6a242766ee04f",
-        "hashType": "sha256",
-        "size": 34877923,
-        "minSdkVersion": 26,
-        "targetSdkVersion": 36,
-        "nativecode": [
-          "arm64-v8a"
-        ],
-        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
-        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796135690209,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ]
-        ]
-      },
-      {
-        "packageName": "dev.yaaihh.android",
-        "versionName": "0.5.3",
-        "versionCode": 29935436,
-        "apkName": "yaaihh-0.5.3-arm64-v8a.apk",
-        "hash": "bb4bd797a81c2e2911b83ece6a51f50a7c2df84ca272214b88b36215e1096682",
-        "hashType": "sha256",
-        "size": 34845155,
-        "minSdkVersion": 26,
-        "targetSdkVersion": 36,
-        "nativecode": [
-          "arm64-v8a"
-        ],
-        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
-        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796126424154,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ]
-        ]
-      },
-      {
-        "packageName": "dev.yaaihh.android",
-        "versionName": "0.5.2",
-        "versionCode": 29935240,
-        "apkName": "yaaihh-0.5.2-arm64-v8a.apk",
-        "hash": "0e724ecae6e603de51c125128d4f650f79d1f124ff351c5cad17d163c1c34fbd",
-        "hashType": "sha256",
-        "size": 34693603,
-        "minSdkVersion": 26,
-        "targetSdkVersion": 36,
-        "nativecode": [
-          "arm64-v8a"
-        ],
-        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
-        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796111408550,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ]
-        ]
-      },
-      {
-        "packageName": "dev.yaaihh.android",
-        "versionName": "0.4.2",
-        "versionCode": 29933804,
-        "apkName": "yaaihh-0.4.2-arm64-v8a.apk",
-        "hash": "f60b7e6eb8f84394d919aedbf040f0aaa43bed0aacba416ae9dcc79b087cc39d",
-        "hashType": "sha256",
-        "size": 91410915,
-        "minSdkVersion": 26,
-        "targetSdkVersion": 36,
-        "nativecode": [
-          "arm64-v8a"
-        ],
-        "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
-        "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796028694279,
+        "added": 1796147297662,
         "uses-permission": [
           [
             "android.permission.INTERNET",
