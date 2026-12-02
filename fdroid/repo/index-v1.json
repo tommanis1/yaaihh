@@ -1,9 +1,9 @@
 {
   "repo": {
-    "timestamp": 1796150336185,
+    "timestamp": 1796200044423,
     "version": 20002,
     "name": "yaaihh",
-    "address": "https://tommanis1.github.io/yaaihh/fdroid/repo",
+    "address": "https://tommasopacciani.com/yaaihh/fdroid/repo",
     "description": "Official yaaihh Android releases (signed offline)."
   },
   "requests": {
@@ -24,8 +24,8 @@
       ],
       "suggestedVersionCode": "29935836",
       "suggestedVersionName": "0.5.7",
-      "added": 1796150336185,
-      "lastUpdated": 1796150336185
+      "added": 1796200044423,
+      "lastUpdated": 1796200044423
     }
   ],
   "packages": {
@@ -45,7 +45,7 @@
         ],
         "signer": "ffe61f51bcfbd1a2b1dc3fa253e2ec063ae5eb9074a7fa38d521fd3c5b9d1852",
         "sig": "78b76dd9f18ff1d82e8a81afdb0a3624",
-        "added": 1796150336185,
+        "added": 1796200044423,
         "uses-permission": [
           [
             "android.permission.INTERNET",
